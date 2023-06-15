@@ -8,4 +8,4 @@ Obviously you won't have write access to this repo, so here's what you do:
 6. Wait for build to finish
 7. Download binary
 8. Run `mksnapshot generate_combustion_info` or `wine mksnapshot generate_combustion_info` depending on Windows or Linux
-9. Copy the pieces to the right spot in combustion engine's source
+9. Copy the pieces to the right spot in combustion reactor's source
